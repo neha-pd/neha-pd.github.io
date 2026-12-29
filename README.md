@@ -1,6 +1,6 @@
-# Neha Desai · Frontend engineering
+# Neha Desai · Technical product delivery
 
-Personal portfolio featuring Vue.js engineering, accessible interfaces, technical delivery and projects built in the open.
+Personal portfolio featuring technical product delivery, Vue.js engineering, accessible interfaces and projects built in the open.
 
 **Website:** https://neha-pd.github.io/
 
