@@ -20,3 +20,4 @@
 
 /* Actual prototype previews and separate live/source destinations. */
 .building-card{display:flex;flex-direction:column;min-width:0}.building-card>p:not(.problem){max-width:none}.build-preview{margin-top:auto;padding-top:24px}.building-card .build-preview img{margin:0;aspect-ratio:16/10;object-fit:cover;object-position:top}.build-preview figcaption{font-size:9px;color:var(--muted);margin-top:10px;line-height:1.6}.build-links{display:flex;flex-wrap:wrap;gap:12px 25px;margin-top:18px}.building-card .build-links a{margin:0;min-height:44px}.build-status{line-height:1.65}
+.saaj-project{margin-top:80px;padding-top:80px;border-top:1px solid var(--line)}@media(min-width:781px){.saaj-project .fitkin-images{order:-1}}@media(max-width:780px){.saaj-project{margin-top:52px;padding-top:46px}}

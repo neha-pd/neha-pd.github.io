@@ -21,6 +21,6 @@ Open http://127.0.0.1:8876 . Static HTML, CSS and JavaScript; no build step or p
 
 ## Assets and content
 
-Project images are actual screenshots from Neha's public repositories and use fictional demo data. The portrait is AI-assisted, based on reference photos supplied by Neha's representative. Enterprise case studies contain summaries, not confidential client screens or code. Manrope is self-hosted under the included SIL Open Font License.
+Project images are actual screenshots from Neha's public repositories and use fictional demo data. The SAAJ screens show the live store, with the brand's own saree photographs. The portrait is AI-assisted, based on reference photos supplied by Neha's representative. Enterprise case studies contain summaries, not confidential client screens or code. Manrope is self-hosted under the included SIL Open Font License.
 
 The site contains no analytics or contact-form backend. Theme preference is stored locally in the visitor's browser.
